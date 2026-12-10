@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-08",
+ "asof": "2026-12-09",
  "status": "pass",
  "blocked_by": [],
  "checks": [
@@ -11,11 +11,11 @@
    "warn": [],
    "info": {
     "first": "1999-03-10",
-    "last": "2026-12-08",
-    "rows": 6981,
+    "last": "2026-12-09",
+    "rows": 6982,
     "exchange": "XNYS",
     "sessions_behind": 0,
-    "tr_vs_vendor_max_annual_gap": 0.00010228489109220806
+    "tr_vs_vendor_max_annual_gap": 0.00010238320126421119
    },
    "required": true
   },
@@ -27,11 +27,11 @@
    "warn": [],
    "info": {
     "first": "2012-05-04",
-    "last": "2026-12-09",
-    "rows": 3534,
+    "last": "2026-12-10",
+    "rows": 3535,
     "exchange": "XSHG",
     "sessions_behind": 0,
-    "tr_vs_vendor_max_annual_gap": 0.0003935134844115229
+    "tr_vs_vendor_max_annual_gap": 0.0003935159457915116
    },
    "required": true
   },
@@ -43,11 +43,11 @@
    "warn": [],
    "info": {
     "first": "2008-01-02",
-    "last": "2026-12-09",
-    "rows": 4667,
+    "last": "2026-12-10",
+    "rows": 4668,
     "exchange": "XHKG",
     "sessions_behind": 0,
-    "tr_vs_vendor_max_annual_gap": 0.0011220255772106391
+    "tr_vs_vendor_max_annual_gap": 0.001122306256792327
    },
    "required": true
   },
@@ -59,11 +59,11 @@
    "warn": [],
    "info": {
     "first": "2002-07-30",
-    "last": "2026-12-08",
-    "rows": 6130,
+    "last": "2026-12-09",
+    "rows": 6131,
     "exchange": "XNYS",
     "sessions_behind": 0,
-    "tr_vs_vendor_max_annual_gap": 0.0004213225383764563
+    "tr_vs_vendor_max_annual_gap": 0.00042005071392647864
    },
    "required": true
   },
@@ -75,13 +75,29 @@
    "warn": [],
    "info": {
     "first": "2004-11-18",
-    "last": "2026-12-08",
-    "rows": 5548,
+    "last": "2026-12-09",
+    "rows": 5549,
     "exchange": "XNYS",
     "sessions_behind": 0,
     "tr_vs_vendor_max_annual_gap": 3.3306690738754696e-15
    },
    "required": true
+  },
+  {
+   "key": "asset:ust_mid",
+   "symbol": "IEF",
+   "status": "pass",
+   "fail": [],
+   "warn": [],
+   "info": {
+    "first": "2002-07-30",
+    "last": "2026-12-09",
+    "rows": 6131,
+    "exchange": "XNYS",
+    "sessions_behind": 0,
+    "tr_vs_vendor_max_annual_gap": 0.0001487679570837397
+   },
+   "required": false
   },
   {
    "key": "cash:usd_tbill",
@@ -91,11 +107,11 @@
    "warn": [],
    "info": {
     "first": "2007-05-30",
-    "last": "2026-12-08",
-    "rows": 4914,
+    "last": "2026-12-09",
+    "rows": 4915,
     "exchange": "XNYS",
     "sessions_behind": 0,
-    "tr_vs_vendor_max_annual_gap": 1.5238604500256159e-05
+    "tr_vs_vendor_max_annual_gap": 1.503816602532737e-05
    },
    "required": true
   },
@@ -110,7 +126,7 @@
     "last": "2026-12-04",
     "rows": 7002,
     "exchange": "XNYS",
-    "sessions_behind": 2
+    "sessions_behind": 3
    },
    "required": true
   },
@@ -122,8 +138,8 @@
    "warn": [],
    "info": {
     "first": "2003-12-01",
-    "last": "2026-12-09",
-    "rows": 5989,
+    "last": "2026-12-10",
+    "rows": 5990,
     "exchange": "XNYS",
     "sessions_behind": 0,
     "overlap_days": 250,
@@ -143,7 +159,7 @@
     "last": "2026-12-04",
     "rows": 7002,
     "exchange": "XNYS",
-    "sessions_behind": 2
+    "sessions_behind": 3
    },
    "required": true
   },
@@ -155,8 +171,8 @@
    "warn": [],
    "info": {
     "first": "2001-07-16",
-    "last": "2026-12-09",
-    "rows": 6435,
+    "last": "2026-12-10",
+    "rows": 6436,
     "exchange": "XNYS",
     "sessions_behind": 0,
     "overlap_days": 250,
@@ -176,7 +192,7 @@
     "last": "2026-12-04",
     "rows": 7003,
     "exchange": "XNYS",
-    "sessions_behind": 2
+    "sessions_behind": 3
    },
    "required": true
   },
@@ -188,8 +204,8 @@
    "warn": [],
    "info": {
     "first": "2001-06-25",
-    "last": "2026-12-09",
-    "rows": 6379,
+    "last": "2026-12-10",
+    "rows": 6380,
     "exchange": "XNYS",
     "sessions_behind": 0,
     "overlap_days": 250,
@@ -197,6 +213,66 @@
     "max_abs_rel_diff": 0.01004895604315803
    },
    "required": true
+  },
+  {
+   "key": "macro:fed_upper",
+   "symbol": "DFEDTARU",
+   "status": "pass",
+   "fail": [],
+   "warn": [],
+   "info": {
+    "first": "2008-12-16",
+    "last": "2026-12-09",
+    "rows": 6568,
+    "exchange": "XNYS",
+    "sessions_behind": 0
+   },
+   "required": false
+  },
+  {
+   "key": "macro:ust10y",
+   "symbol": "DGS10",
+   "status": "pass",
+   "fail": [],
+   "warn": [],
+   "info": {
+    "first": "1999-01-04",
+    "last": "2026-12-08",
+    "rows": 6987,
+    "exchange": "XNYS",
+    "sessions_behind": 1
+   },
+   "required": false
+  },
+  {
+   "key": "macro:real10y",
+   "symbol": "DFII10",
+   "status": "pass",
+   "fail": [],
+   "warn": [],
+   "info": {
+    "first": "2003-01-02",
+    "last": "2026-12-08",
+    "rows": 5987,
+    "exchange": "XNYS",
+    "sessions_behind": 1
+   },
+   "required": false
+  },
+  {
+   "key": "macro:dxy",
+   "symbol": "DX-Y.NYB",
+   "status": "pass",
+   "fail": [],
+   "warn": [],
+   "info": {
+    "first": "1999-01-01",
+    "last": "2026-12-10",
+    "rows": 7064,
+    "exchange": "XNYS",
+    "sessions_behind": 0
+   },
+   "required": false
   }
  ],
  "notes": [
