@@ -37,11 +37,11 @@ def expand_watchlist(cfg: dict) -> dict:
     return cfg
 
 
-NON_RULE_KEYS = {"site", "research", "validation", "watchlist", "_说明"}
+NON_RULE_KEYS = {"site", "research", "validation", "watchlist", "macro", "_说明"}
 
 
 def config_hash(cfg: dict) -> str:
-    """只对"规则"部分取指纹：网站、研究、网格设置和观察列表的变化不改变指纹。"""
+    """只对"规则"部分取指纹：网站、研究、网格设置、观察列表和宏观面板的变化不改变指纹。"""
     rules = {k: v for k, v in cfg.items() if k not in NON_RULE_KEYS}
     rules["assets"] = [a for a in cfg.get("assets", []) if not a.get("watch")]
     blob = json.dumps(rules, sort_keys=True, ensure_ascii=False, default=str).encode()

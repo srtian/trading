@@ -14,7 +14,9 @@ from .totalreturn import tr_reconciliation
 RECENT_SESSIONS = 30
 
 
-def check_series(key: str, raw: pd.DataFrame, symbol: str, asof, qc: dict, has_actions: bool = True) -> dict:
+def check_series(key: str, raw: pd.DataFrame, symbol: str, asof, qc: dict, has_actions: bool = True,
+                 kind: str = "price") -> dict:
+    """kind="rate"：利率序列（单位 %），可以为负，跳变按绝对变化（百分点）判断。"""
     res = {"key": key, "symbol": symbol, "status": "pass", "fail": [], "warn": [], "info": {}}
     if raw is None or raw.empty:
         res["fail"].append("无数据")
@@ -26,7 +28,7 @@ def check_series(key: str, raw: pd.DataFrame, symbol: str, asof, qc: dict, has_a
     res["info"]["rows"] = int(len(raw))
     if not raw.index.is_monotonic_increasing or raw.index.has_duplicates:
         res["fail"].append("日期非递增或有重复")
-    if (c.dropna() <= 0).any():
+    if kind != "rate" and (c.dropna() <= 0).any():
         res["fail"].append("存在非正价格")
     n_nan = int(c.isna().sum())
     if n_nan:
@@ -45,15 +47,21 @@ def check_series(key: str, raw: pd.DataFrame, symbol: str, asof, qc: dict, has_a
     except Exception as e:  # 日历不支持的交易所：只记录
         res["warn"].append(f"无法检查时效：{e}")
 
-    ret = c.pct_change(fill_method=None)
+    if kind == "rate":
+        ret = c.diff()
+        limit = qc.get("max_abs_rate_change", 1.0)
+    else:
+        ret = c.pct_change(fill_method=None)
+        limit = qc.get("max_abs_return", 0.25)
     if has_actions:
         event = (raw["dividends"] > 0) | (raw["splits"] > 0)
     else:
         event = pd.Series(False, index=raw.index)
-    big = ret[(ret.abs() > qc.get("max_abs_return", 0.25)) & ~event].dropna()
+    big = ret[(ret.abs() > limit) & ~event].dropna()
     recent = big[big.index >= raw.index[-min(RECENT_SESSIONS, len(raw))]]
     if len(recent):
-        res["fail"].append("近期异常跳变：" + ", ".join(f"{d.date()} {v:+.1%}" for d, v in recent.items()))
+        fmt = (lambda v: f"{v:+.2f} 个百分点") if kind == "rate" else (lambda v: f"{v:+.1%}")
+        res["fail"].append("近期异常跳变：" + ", ".join(f"{d.date()} {fmt(v)}" for d, v in recent.items()))
     old = big.drop(recent.index)
     if len(old):
         res["warn"].append(f"历史上 {len(old)} 次单日变动超过阈值（最早 {old.index[0].date()}）")
@@ -120,10 +128,20 @@ def run_gates(cfg: dict, raw: dict, asof) -> dict:
                 if r["status"] == "pass":
                     r["status"] = "warn"
             checks.append(r)
+    for m in cfg.get("macro") or []:      # 宏观背景序列：只展示，永不阻断信号
+        k = f"macro:{m['id']}"
+        sig = m["signal"]
+        r = check_series(k, raw.get(k), sig.get("symbol") or sig.get("series", m["id"]), asof,
+                         {**qc, "min_history_rows": 100,
+                          "stale_sessions": 5 if sig.get("source") == "fred" else qc.get("stale_sessions", 3)},
+                         has_actions=False, kind=m.get("kind", "rate"))
+        r["required"] = False
+        checks.append(r)
     blocked = [r["key"] for r in checks if r["required"] and r["status"] == "fail"]
     return {
         "asof": str(pd.Timestamp(asof).date()),
-        "status": "blocked" if blocked else ("warn" if any(r["status"] == "warn" for r in checks) else "pass"),
+        "status": "blocked" if blocked else ("warn" if any(r["status"] == "warn" for r in checks
+                                                        if not r["key"].startswith("macro:")) else "pass"),
         "blocked_by": blocked,
         "checks": checks,
         "notes": [
