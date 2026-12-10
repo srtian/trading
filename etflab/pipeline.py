@@ -24,6 +24,7 @@ from .data.totalreturn import withholding_drag
 from .engine import backtest as bt
 from .engine.sizing import Sizer, apply_buffer
 from .engine.stats import metrics, stationary_bootstrap_sharpe_ci
+from .macro import macro_snapshot
 
 
 def _git_sha() -> str | None:
@@ -81,6 +82,12 @@ def build_signal(cfg: dict, raw: dict, asof, store_info: dict | None = None, boo
     out = {"asof": str(asof.date()), "base_currency": cfg.get("base_currency", "USD"),
            "status": health["status"], "provenance": prov, "health_summary": {
                "status": health["status"], "blocked_by": health["blocked_by"]}}
+    try:                                  # 宏观背景：只展示；任何异常都不影响信号
+        mac = macro_snapshot(cfg, raw, asof)
+    except Exception as e:  # noqa: BLE001
+        mac = {"items": [], "regime": {"label": "数据不足", "score": None, "n": 0, "text": f"计算失败：{e}"}}
+    if mac:
+        out["macro"] = mac
     if health["status"] == "blocked":
         out["message"] = "数据质量闸门未通过，今天不给出建议。原因见 health 文件。"
         return out, health

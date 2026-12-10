@@ -188,6 +188,56 @@ def position_bar(target, low, high, current, scale=0.6) -> str:
             f'<circle cx="{s(current):.1f}" cy="11" r="4.5" fill="var(--s2)" stroke="var(--card)" stroke-width="2"/></svg>')
 
 
+def macro_section(mac: dict | None) -> str:
+    """宏观利率背景：每个指标一行小卡片 + 实际利率与美元指数近 3 年走势。只展示，不参与仓位。"""
+    if not mac or not mac.get("items"):
+        return ""
+    rg = mac.get("regime", {})
+    cls = rg.get("cls", "warn")
+    icon = {"bad": "▲", "ok": "▼", "warn": "•"}.get(cls, "•")
+    st_badge = {"上行": "bad", "下行": "ok"}
+
+    def chg(x, key):
+        v = x.get(key)
+        if v is None:
+            return "-"
+        return f"{v * 100:+.0f}bp" if x["kind"] == "rate" else pct(v, 1, sign=True)
+
+    blocks = []
+    for x in mac["items"]:
+        if x.get("status") != "ok":
+            blocks.append(f'<div style="padding:8px 0;border-top:1px solid var(--line)"><b>{E(x["name"])}</b>'
+                          f' <span class="tiny">暂无数据</span></div>')
+            continue
+        blocks.append(
+            f'<div style="padding:8px 0;border-top:1px solid var(--line)">'
+            f'<div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline">'
+            f'<b>{E(x["name"])}</b><span class="badge {st_badge.get(x["state"], "warn")}">{E(x["state"])}</span></div>'
+            f'<div class="stats"><div><span class="tiny">最新</span><b>{x["last"]:.2f}{E(x.get("unit", ""))}</b></div>'
+            f'<div><span class="tiny">1 个月</span><b>{chg(x, "chg_1m")}</b></div>'
+            f'<div><span class="tiny">3 个月</span><b>{chg(x, "chg_3m")}</b></div>'
+            f'<div><span class="tiny">10 年分位</span><b>{pct(x.get("pct_rank_10y"), 0)}</b></div></div></div>')
+    dates = sorted(x["last_date"] for x in mac["items"] if x.get("last_date"))
+    asof = "" if not dates else (f"数据截至 {E(dates[0])}" if dates[0] == dates[-1]
+                                 else f"数据截至 {E(dates[0])}～{E(dates[-1])}")
+    charts = ""
+    for xid, title in (("real10y", "10 年期实际利率（%）"), ("dxy", "美元指数")):
+        x = next((i for i in mac["items"] if i["id"] == xid and i.get("status") == "ok"), None)
+        if x and x.get("series_3y", {}).get("dates"):
+            charts += (f'<h3 style="margin-top:14px">{E(title)} · 近 3 年</h3>'
+                       + line_chart([{"name": x["name"], "color": SERIES_COLORS[0], **x["series_3y"]}],
+                                    fmt="num", dp=2, height=140))
+    return (f'<h2>宏观利率环境</h2><div class="card">'
+            f'<div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline">'
+            f'<h3 class="{cls}">{icon} {E(rg.get("label", "-"))}</h3>'
+            f'<span class="tiny">收紧分 {E(str(rg.get("score")))} / {E(str(rg.get("n")))}</span></div>'
+            f'<p class="small">{E(rg.get("text", ""))}</p><p class="tiny">{asof}</p>'
+            f'{"".join(blocks)}{charts}'
+            '<p class="tiny">趋势：高于 200 期均线且 3 个月上升 = 上行，低于且下降 = 下行，其余 = 震荡。'
+            '收紧分 = 上行指标数 − 下行指标数。'
+            f'{E(mac.get("note", ""))}要让它影响仓位，属于规则修改，需先登记并通过样本外检验。</p></div>')
+
+
 def page(title: str, active: str, body: str, foot: str = "") -> str:
     tabs = [("index.html", "今日决策"), ("evidence.html", "证据"), ("tracking.html", "模型跟踪"),
             ("health.html", "数据健康"), ("add.html", "添加 ETF")]
@@ -246,6 +296,7 @@ def page_today(sig: dict, health: dict, repo: str | None) -> str:
             f'<span>× F/10 = {pct(at.get("after_trend"))}</span>→<span>单资产上限后 {pct(at.get("after_asset_cap"))}</span>→'
             f'<span>最终 {pct(at.get("final"))}</span></div>'
             f'<p class="tiny">缓冲区 {pct(x["buffer_low"])}～{pct(x["buffer_high"])} · 预提税损 {pct(x.get("withholding_drag_annual"), 2)}/年</p></div>')
+    body += macro_section(sig.get("macro"))
     body += ('<h2>每只资产：从风险预算到最终仓位</h2>' + "".join(cards)
              + '<p class="tiny">仓位条：蓝线 = 目标，浅色带 = 缓冲区，橙点 = 模型组合当前持仓（刻度 0～60%）。'
              'F 为趋势强度（0～20，10 为正常仓位，0 为空仓）。</p>')

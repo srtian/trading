@@ -32,7 +32,7 @@ class Panel:
 
 
 def fetch_all(cfg: dict, offline: dict | None = None) -> dict:
-    """取全部原始序列：资产、现金、现金回补利率、汇率。返回 {key: DataFrame}。"""
+    """取全部原始序列：资产、现金、现金回补利率、汇率、宏观指标。返回 {key: DataFrame}。"""
     start = cfg.get("start", "1999-01-01")
     out = {}
 
@@ -61,6 +61,8 @@ def fetch_all(cfg: dict, offline: dict | None = None) -> dict:
                 except Exception as e:  # 缺一个源时由质量闸门判断能否继续
                     out[f"fx:{ccy}:{part}"] = None
                     out.setdefault("_errors", {})[f"fx:{ccy}:{part}"] = str(e)
+    for m in cfg.get("macro") or []:      # 宏观背景：只展示，不参与仓位，失败不阻断
+        _try(f"macro:{m['id']}", m["signal"])
     return out
 
 
