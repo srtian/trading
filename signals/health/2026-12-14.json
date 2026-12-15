@@ -1,0 +1,285 @@
+{
+ "asof": "2026-12-14",
+ "status": "warn",
+ "blocked_by": [],
+ "checks": [
+  {
+   "key": "asset:nasdaq100",
+   "symbol": "QQQ",
+   "status": "pass",
+   "fail": [],
+   "warn": [],
+   "info": {
+    "first": "1999-03-10",
+    "last": "2026-12-15",
+    "rows": 6986,
+    "exchange": "XNYS",
+    "sessions_behind": 0,
+    "tr_vs_vendor_max_annual_gap": 0.00010208330824268419
+   },
+   "required": true
+  },
+  {
+   "key": "asset:csi300",
+   "symbol": "510300.SS",
+   "status": "warn",
+   "fail": [],
+   "warn": [
+    "1 个缺失收盘价"
+   ],
+   "info": {
+    "first": "2012-05-04",
+    "last": "2026-12-15",
+    "rows": 3538,
+    "exchange": "XSHG",
+    "sessions_behind": 0,
+    "tr_vs_vendor_max_annual_gap": 0.00039343704732153206
+   },
+   "required": true
+  },
+  {
+   "key": "asset:hsi",
+   "symbol": "2800.HK",
+   "status": "warn",
+   "fail": [],
+   "warn": [
+    "1 个缺失收盘价"
+   ],
+   "info": {
+    "first": "2008-01-02",
+    "last": "2026-12-15",
+    "rows": 4671,
+    "exchange": "XHKG",
+    "sessions_behind": 0,
+    "tr_vs_vendor_max_annual_gap": 0.0011217569918789971
+   },
+   "required": true
+  },
+  {
+   "key": "asset:ust_long",
+   "symbol": "TLT",
+   "status": "pass",
+   "fail": [],
+   "warn": [],
+   "info": {
+    "first": "2002-07-30",
+    "last": "2026-12-15",
+    "rows": 6135,
+    "exchange": "XNYS",
+    "sessions_behind": 0,
+    "tr_vs_vendor_max_annual_gap": 0.00042096728712648357
+   },
+   "required": true
+  },
+  {
+   "key": "asset:gold",
+   "symbol": "GLD",
+   "status": "pass",
+   "fail": [],
+   "warn": [],
+   "info": {
+    "first": "2004-11-18",
+    "last": "2026-12-15",
+    "rows": 5553,
+    "exchange": "XNYS",
+    "sessions_behind": 0,
+    "tr_vs_vendor_max_annual_gap": 3.3306690738754696e-15
+   },
+   "required": true
+  },
+  {
+   "key": "asset:ust_mid",
+   "symbol": "IEF",
+   "status": "pass",
+   "fail": [],
+   "warn": [],
+   "info": {
+    "first": "2002-07-30",
+    "last": "2026-12-15",
+    "rows": 6135,
+    "exchange": "XNYS",
+    "sessions_behind": 0,
+    "tr_vs_vendor_max_annual_gap": 0.0001495442465206942
+   },
+   "required": false
+  },
+  {
+   "key": "cash:usd_tbill",
+   "symbol": "BIL",
+   "status": "pass",
+   "fail": [],
+   "warn": [],
+   "info": {
+    "first": "2007-05-30",
+    "last": "2026-12-15",
+    "rows": 4919,
+    "exchange": "XNYS",
+    "sessions_behind": 0,
+    "tr_vs_vendor_max_annual_gap": 1.5535271645550353e-05
+   },
+   "required": true
+  },
+  {
+   "key": "fx:SGD:history",
+   "symbol": "DEXSIUS",
+   "status": "pass",
+   "fail": [],
+   "warn": [],
+   "info": {
+    "first": "1999-01-04",
+    "last": "2026-12-11",
+    "rows": 7007,
+    "exchange": "XNYS",
+    "sessions_behind": 1
+   },
+   "required": true
+  },
+  {
+   "key": "fx:SGD:recent",
+   "symbol": "SGD=X",
+   "status": "pass",
+   "fail": [],
+   "warn": [],
+   "info": {
+    "first": "2003-12-01",
+    "last": "2026-12-15",
+    "rows": 5994,
+    "exchange": "XNYS",
+    "sessions_behind": 0,
+    "overlap_days": 250,
+    "median_abs_rel_diff": 0.0014155628741411852,
+    "max_abs_rel_diff": 0.006019800396039665
+   },
+   "required": true
+  },
+  {
+   "key": "fx:HKD:history",
+   "symbol": "DEXHKUS",
+   "status": "pass",
+   "fail": [],
+   "warn": [],
+   "info": {
+    "first": "1999-01-04",
+    "last": "2026-12-11",
+    "rows": 7007,
+    "exchange": "XNYS",
+    "sessions_behind": 1
+   },
+   "required": true
+  },
+  {
+   "key": "fx:HKD:recent",
+   "symbol": "HKD=X",
+   "status": "pass",
+   "fail": [],
+   "warn": [],
+   "info": {
+    "first": "2001-07-16",
+    "last": "2026-12-15",
+    "rows": 6440,
+    "exchange": "XNYS",
+    "sessions_behind": 0,
+    "overlap_days": 250,
+    "median_abs_rel_diff": 0.00017869047652463443,
+    "max_abs_rel_diff": 0.002017881055180526
+   },
+   "required": true
+  },
+  {
+   "key": "fx:CNY:history",
+   "symbol": "DEXCHUS",
+   "status": "pass",
+   "fail": [],
+   "warn": [],
+   "info": {
+    "first": "1999-01-04",
+    "last": "2026-12-11",
+    "rows": 7008,
+    "exchange": "XNYS",
+    "sessions_behind": 1
+   },
+   "required": true
+  },
+  {
+   "key": "fx:CNY:recent",
+   "symbol": "CNY=X",
+   "status": "pass",
+   "fail": [],
+   "warn": [],
+   "info": {
+    "first": "2001-06-25",
+    "last": "2026-12-15",
+    "rows": 6384,
+    "exchange": "XNYS",
+    "sessions_behind": 0,
+    "overlap_days": 250,
+    "median_abs_rel_diff": 0.0007098248612942282,
+    "max_abs_rel_diff": 0.01004895604315803
+   },
+   "required": true
+  },
+  {
+   "key": "macro:fed_upper",
+   "symbol": "DFEDTARU",
+   "status": "pass",
+   "fail": [],
+   "warn": [],
+   "info": {
+    "first": "2008-12-16",
+    "last": "2026-12-15",
+    "rows": 6574,
+    "exchange": "XNYS",
+    "sessions_behind": 0
+   },
+   "required": false
+  },
+  {
+   "key": "macro:ust10y",
+   "symbol": "DGS10",
+   "status": "pass",
+   "fail": [],
+   "warn": [],
+   "info": {
+    "first": "1999-01-04",
+    "last": "2026-12-11",
+    "rows": 6990,
+    "exchange": "XNYS",
+    "sessions_behind": 1
+   },
+   "required": false
+  },
+  {
+   "key": "macro:real10y",
+   "symbol": "DFII10",
+   "status": "pass",
+   "fail": [],
+   "warn": [],
+   "info": {
+    "first": "2003-01-02",
+    "last": "2026-12-11",
+    "rows": 5990,
+    "exchange": "XNYS",
+    "sessions_behind": 1
+   },
+   "required": false
+  },
+  {
+   "key": "macro:dxy",
+   "symbol": "DX-Y.NYB",
+   "status": "pass",
+   "fail": [],
+   "warn": [],
+   "info": {
+    "first": "1999-01-01",
+    "last": "2026-12-15",
+    "rows": 7067,
+    "exchange": "XNYS",
+    "sessions_behind": 0
+   },
+   "required": false
+  }
+ ],
+ "notes": [
+  "自建毛总收益与供应商复权价的对账只能证明两者口径一致；若供应商复权价本身由同一公式算出，它不构成独立验证。独立验证见 reference/issuer_annual_returns.csv（发行商公布的年度总收益）。"
+ ]
+}
