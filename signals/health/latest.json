@@ -1,82 +1,84 @@
 {
- "asof": "2026-12-14",
+ "asof": "2026-12-15",
  "status": "warn",
  "blocked_by": [],
  "checks": [
   {
    "key": "asset:nasdaq100",
    "symbol": "QQQ",
-   "status": "pass",
+   "status": "warn",
    "fail": [],
-   "warn": [],
+   "warn": [
+    "1 个缺失收盘价"
+   ],
    "info": {
     "first": "1999-03-10",
     "last": "2026-12-15",
     "rows": 6986,
     "exchange": "XNYS",
     "sessions_behind": 0,
-    "tr_vs_vendor_max_annual_gap": 0.00010208330824268419
+    "tr_vs_vendor_max_annual_gap": 0.00010188105824515681
    },
    "required": true
   },
   {
    "key": "asset:csi300",
    "symbol": "510300.SS",
-   "status": "warn",
+   "status": "pass",
    "fail": [],
-   "warn": [
-    "1 个缺失收盘价"
-   ],
+   "warn": [],
    "info": {
     "first": "2012-05-04",
-    "last": "2026-12-15",
-    "rows": 3538,
+    "last": "2026-12-16",
+    "rows": 3539,
     "exchange": "XSHG",
     "sessions_behind": 0,
-    "tr_vs_vendor_max_annual_gap": 0.00039343704732153206
+    "tr_vs_vendor_max_annual_gap": 0.00039343425444160474
    },
    "required": true
   },
   {
    "key": "asset:hsi",
    "symbol": "2800.HK",
-   "status": "warn",
+   "status": "pass",
    "fail": [],
-   "warn": [
-    "1 个缺失收盘价"
-   ],
+   "warn": [],
    "info": {
     "first": "2008-01-02",
-    "last": "2026-12-15",
-    "rows": 4671,
+    "last": "2026-12-16",
+    "rows": 4672,
     "exchange": "XHKG",
     "sessions_behind": 0,
-    "tr_vs_vendor_max_annual_gap": 0.0011217569918789971
+    "tr_vs_vendor_max_annual_gap": 0.0011219398910301548
    },
    "required": true
   },
   {
    "key": "asset:ust_long",
    "symbol": "TLT",
-   "status": "pass",
+   "status": "warn",
    "fail": [],
-   "warn": [],
+   "warn": [
+    "1 个缺失收盘价"
+   ],
    "info": {
     "first": "2002-07-30",
     "last": "2026-12-15",
     "rows": 6135,
     "exchange": "XNYS",
     "sessions_behind": 0,
-    "tr_vs_vendor_max_annual_gap": 0.00042096728712648357
+    "tr_vs_vendor_max_annual_gap": 0.0004209770008838376
    },
    "required": true
   },
   {
    "key": "asset:gold",
    "symbol": "GLD",
-   "status": "pass",
+   "status": "warn",
    "fail": [],
-   "warn": [],
+   "warn": [
+    "1 个缺失收盘价"
+   ],
    "info": {
     "first": "2004-11-18",
     "last": "2026-12-15",
@@ -90,32 +92,36 @@
   {
    "key": "asset:ust_mid",
    "symbol": "IEF",
-   "status": "pass",
+   "status": "warn",
    "fail": [],
-   "warn": [],
+   "warn": [
+    "1 个缺失收盘价"
+   ],
    "info": {
     "first": "2002-07-30",
     "last": "2026-12-15",
     "rows": 6135,
     "exchange": "XNYS",
     "sessions_behind": 0,
-    "tr_vs_vendor_max_annual_gap": 0.0001495442465206942
+    "tr_vs_vendor_max_annual_gap": 0.0001493689670604148
    },
    "required": false
   },
   {
    "key": "cash:usd_tbill",
    "symbol": "BIL",
-   "status": "pass",
+   "status": "warn",
    "fail": [],
-   "warn": [],
+   "warn": [
+    "1 个缺失收盘价"
+   ],
    "info": {
     "first": "2007-05-30",
     "last": "2026-12-15",
     "rows": 4919,
     "exchange": "XNYS",
     "sessions_behind": 0,
-    "tr_vs_vendor_max_annual_gap": 1.5535271645550353e-05
+    "tr_vs_vendor_max_annual_gap": 1.5336429341150648e-05
    },
    "required": true
   },
@@ -130,7 +136,7 @@
     "last": "2026-12-11",
     "rows": 7007,
     "exchange": "XNYS",
-    "sessions_behind": 1
+    "sessions_behind": 2
    },
    "required": true
   },
@@ -142,8 +148,8 @@
    "warn": [],
    "info": {
     "first": "2003-12-01",
-    "last": "2026-12-15",
-    "rows": 5994,
+    "last": "2026-12-16",
+    "rows": 5995,
     "exchange": "XNYS",
     "sessions_behind": 0,
     "overlap_days": 250,
@@ -163,7 +169,7 @@
     "last": "2026-12-11",
     "rows": 7007,
     "exchange": "XNYS",
-    "sessions_behind": 1
+    "sessions_behind": 2
    },
    "required": true
   },
@@ -175,8 +181,8 @@
    "warn": [],
    "info": {
     "first": "2001-07-16",
-    "last": "2026-12-15",
-    "rows": 6440,
+    "last": "2026-12-16",
+    "rows": 6441,
     "exchange": "XNYS",
     "sessions_behind": 0,
     "overlap_days": 250,
@@ -196,7 +202,7 @@
     "last": "2026-12-11",
     "rows": 7008,
     "exchange": "XNYS",
-    "sessions_behind": 1
+    "sessions_behind": 2
    },
    "required": true
   },
@@ -208,8 +214,8 @@
    "warn": [],
    "info": {
     "first": "2001-06-25",
-    "last": "2026-12-15",
-    "rows": 6384,
+    "last": "2026-12-16",
+    "rows": 6385,
     "exchange": "XNYS",
     "sessions_behind": 0,
     "overlap_days": 250,
@@ -241,8 +247,8 @@
    "warn": [],
    "info": {
     "first": "1999-01-04",
-    "last": "2026-12-11",
-    "rows": 6990,
+    "last": "2026-12-14",
+    "rows": 6991,
     "exchange": "XNYS",
     "sessions_behind": 1
    },
@@ -256,8 +262,8 @@
    "warn": [],
    "info": {
     "first": "2003-01-02",
-    "last": "2026-12-11",
-    "rows": 5990,
+    "last": "2026-12-14",
+    "rows": 5991,
     "exchange": "XNYS",
     "sessions_behind": 1
    },
@@ -271,8 +277,8 @@
    "warn": [],
    "info": {
     "first": "1999-01-01",
-    "last": "2026-12-15",
-    "rows": 7067,
+    "last": "2026-12-16",
+    "rows": 7068,
     "exchange": "XNYS",
     "sessions_behind": 0
    },
