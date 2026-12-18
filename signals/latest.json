@@ -1,14 +1,14 @@
 {
- "asof": "2026-12-16",
+ "asof": "2026-12-17",
  "base_currency": "SGD",
  "status": "warn",
  "provenance": {
-  "generated_at": "2026-12-17T02:22:51+00:00",
+  "generated_at": "2026-12-18T01:30:27+00:00",
   "code_version": "0.1.0",
-  "git_sha": "8fadf5802f607c7af58730b9ca31595737ea614d",
+  "git_sha": "cbfc64770a62dd4eeaa44e485b9e34b82ca49b23",
   "config_sha256": "f599f6948264447f2f8645c9b1fb95ddbf5c01c75f48110ce18f2ea88a2d0e7c",
-  "data_manifest_sha256": "26ff0e7680373d26d63902c0ea6734446e5918a5db3b641af3ccf8d10578e390",
-  "data_revisions_found": 10,
+  "data_manifest_sha256": "18a7242c43fdeb650967d95aead030fa45e46253f15fd4e0289856dbad664fc3",
+  "data_revisions_found": 11,
   "python": "3.12.16",
   "pandas": "3.1.2"
  },
@@ -26,11 +26,11 @@
     "role": "tightening",
     "status": "ok",
     "last": 4.25,
-    "last_date": "2026-12-16",
+    "last_date": "2026-12-17",
     "chg_1m": 0.25,
     "chg_3m": 0.25,
     "pct_rank_10y": 0.59,
-    "sma200": 3.8725,
+    "sma200": 3.875,
     "state": "上行",
     "series_3y": {
      "dates": [
@@ -360,12 +360,12 @@
     "unit": "%",
     "role": "tightening",
     "status": "ok",
-    "last": 4.84,
-    "last_date": "2026-12-15",
-    "chg_1m": -0.31,
-    "chg_3m": -0.13,
-    "pct_rank_10y": 0.971,
-    "sma200": 4.6655,
+    "last": 4.9,
+    "last_date": "2026-12-16",
+    "chg_1m": -0.22,
+    "chg_3m": -0.1,
+    "pct_rank_10y": 0.975,
+    "sma200": 4.6698,
     "state": "震荡",
     "series_3y": {
      "dates": [
@@ -684,7 +684,7 @@
       4.94,
       5.01,
       4.88,
-      4.84
+      4.9
      ]
     }
    },
@@ -695,12 +695,12 @@
     "unit": "%",
     "role": "tightening",
     "status": "ok",
-    "last": 2.77,
-    "last_date": "2026-12-15",
-    "chg_1m": -0.14,
-    "chg_3m": 0.17,
-    "pct_rank_10y": 0.985,
-    "sma200": 2.3551,
+    "last": 2.81,
+    "last_date": "2026-12-16",
+    "chg_1m": -0.11,
+    "chg_3m": 0.19,
+    "pct_rank_10y": 0.989,
+    "sma200": 2.3603,
     "state": "上行",
     "series_3y": {
      "dates": [
@@ -1019,7 +1019,7 @@
       2.79,
       2.9,
       2.79,
-      2.77
+      2.81
      ]
     }
    },
@@ -1030,12 +1030,12 @@
     "unit": "",
     "role": "tightening",
     "status": "ok",
-    "last": 106.451,
-    "last_date": "2026-12-16",
-    "chg_1m": 0.028,
-    "chg_3m": 0.0622,
-    "pct_rank_10y": 0.936,
-    "sma200": 100.6307,
+    "last": 105.962,
+    "last_date": "2026-12-17",
+    "chg_1m": 0.0239,
+    "chg_3m": 0.0573,
+    "pct_rank_10y": 0.918,
+    "sma200": 100.6675,
     "state": "上行",
     "series_3y": {
      "dates": [
@@ -1354,7 +1354,7 @@
       104.01,
       104.9,
       105.51,
-      106.451
+      105.962
      ]
     }
    }
@@ -1364,11 +1364,11 @@
    "cls": "bad",
    "score": 3,
    "n": 4,
-   "text": "利率与美元整体走强：长久期资产（长债、纳指）和黄金承压，现金和短债的收益占优。分批买入的节奏可以放慢，等收益率见顶的迹象。10 年期实际利率 2.77%，处于 2% 以上的高位，持有不生息资产的机会成本高。"
+   "text": "利率与美元整体走强：长久期资产（长债、纳指）和黄金承压，现金和短债的收益占优。分批买入的节奏可以放慢，等收益率见顶的迹象。10 年期实际利率 2.81%，处于 2% 以上的高位，持有不生息资产的机会成本高。"
   },
   "note": "只作背景参考，不参与仓位计算。"
  },
- "signal_session": "2026-12-16",
+ "signal_session": "2026-12-17",
  "is_rebalance_day": false,
  "action": "非调仓日：只观察，不交易",
  "next_rebalance_signal_date": "2026-12-31",
@@ -1386,20 +1386,20 @@
    ],
    "currency": "USD",
    "risk_budget_input": 0.25,
-   "sigma_annual": 0.307477,
+   "sigma_annual": 0.307842,
    "forecast": 0.0,
    "attribution": {
     "risk_budget": 0.25,
-    "vol_scaled": 0.181661,
+    "vol_scaled": 0.181445,
     "after_trend": 0.0,
     "after_asset_cap": 0.0,
     "final": 0.0
    },
    "target": 0.0,
    "buffer_low": 0.0,
-   "buffer_high": 0.018166,
-   "model_current": 0.014271,
-   "model_after_trade": 0.014271,
+   "buffer_high": 0.018145,
+   "model_current": 0.014558,
+   "model_after_trade": 0.014558,
    "outside_buffer": false,
    "withholding_rate": 0.15,
    "withholding_drag_annual": null
@@ -1414,23 +1414,23 @@
    ],
    "currency": "CNY",
    "risk_budget_input": 0.125,
-   "sigma_annual": 0.183569,
+   "sigma_annual": 0.180103,
    "forecast": 0.0,
    "attribution": {
     "risk_budget": 0.125,
-    "vol_scaled": 0.15214,
+    "vol_scaled": 0.155069,
     "after_trend": 0.0,
     "after_asset_cap": 0.0,
     "final": 0.0
    },
    "target": 0.0,
    "buffer_low": 0.0,
-   "buffer_high": 0.015214,
-   "model_current": 0.012184,
-   "model_after_trade": 0.012184,
+   "buffer_high": 0.015507,
+   "model_current": 0.012168,
+   "model_after_trade": 0.012168,
    "outside_buffer": false,
    "withholding_rate": 0.1,
-   "withholding_drag_annual": 0.00157
+   "withholding_drag_annual": null
   },
   {
    "id": "hsi",
@@ -1441,23 +1441,23 @@
    ],
    "currency": "HKD",
    "risk_budget_input": 0.125,
-   "sigma_annual": 0.185771,
+   "sigma_annual": 0.182923,
    "forecast": 0.0,
    "attribution": {
     "risk_budget": 0.125,
-    "vol_scaled": 0.150337,
+    "vol_scaled": 0.152677,
     "after_trend": 0.0,
     "after_asset_cap": 0.0,
     "final": 0.0
    },
    "target": 0.0,
    "buffer_low": 0.0,
-   "buffer_high": 0.015034,
-   "model_current": 0.012181,
-   "model_after_trade": 0.012181,
+   "buffer_high": 0.015268,
+   "model_current": 0.012185,
+   "model_after_trade": 0.012185,
    "outside_buffer": false,
    "withholding_rate": 0.0,
-   "withholding_drag_annual": 0.0
+   "withholding_drag_annual": null
   },
   {
    "id": "ust_long",
@@ -1468,20 +1468,20 @@
    ],
    "currency": "USD",
    "risk_budget_input": 0.25,
-   "sigma_annual": 0.115978,
+   "sigma_annual": 0.117773,
    "forecast": 0.0,
    "attribution": {
     "risk_budget": 0.25,
-    "vol_scaled": 0.481615,
+    "vol_scaled": 0.474274,
     "after_trend": 0.0,
     "after_asset_cap": 0.0,
     "final": 0.0
    },
    "target": 0.0,
    "buffer_low": 0.0,
-   "buffer_high": 0.048162,
-   "model_current": 0.042854,
-   "model_after_trade": 0.042854,
+   "buffer_high": 0.047427,
+   "model_current": 0.042505,
+   "model_after_trade": 0.042505,
    "outside_buffer": false,
    "withholding_rate": 0.0,
    "withholding_drag_annual": null
@@ -1496,20 +1496,20 @@
    ],
    "currency": "USD",
    "risk_budget_input": 0.25,
-   "sigma_annual": 0.25252,
+   "sigma_annual": 0.248664,
    "forecast": 0.0,
    "attribution": {
     "risk_budget": 0.25,
-    "vol_scaled": 0.221197,
+    "vol_scaled": 0.224626,
     "after_trend": 0.0,
     "after_asset_cap": 0.0,
     "final": 0.0
    },
    "target": 0.0,
    "buffer_low": 0.0,
-   "buffer_high": 0.02212,
-   "model_current": 0.022015,
-   "model_after_trade": 0.022015,
+   "buffer_high": 0.022463,
+   "model_current": 0.021758,
+   "model_after_trade": 0.021758,
    "outside_buffer": false,
    "withholding_rate": 0.0,
    "withholding_drag_annual": null
@@ -1523,8 +1523,8 @@
    ],
    "currency": "USD",
    "risk_budget_input": 0.0,
-   "sigma_annual": 0.061483,
-   "forecast": 1.599909,
+   "sigma_annual": 0.062383,
+   "forecast": 1.612277,
    "attribution": {
     "risk_budget": 0.0,
     "vol_scaled": 0.0,
@@ -1544,19 +1544,19 @@
  ],
  "model_portfolio_backtest": {
   "start": "2000-03-14",
-  "end": "2026-12-16",
-  "cagr": 0.05895331192217612,
-  "vol": 0.08477768306598468,
-  "sharpe": 0.6477743685229385,
-  "sortino": 0.7949454566065683,
+  "end": "2026-12-17",
+  "cagr": 0.059050521236359454,
+  "vol": 0.08477286297541797,
+  "sharpe": 0.6475515362344347,
+  "sortino": 0.7946723708149616,
   "max_drawdown": -0.1401013414151585,
-  "calmar": 0.4207904887040401,
-  "turnover_per_year": 2.153939573113284,
-  "psr_gt0": 0.9995311745972006,
-  "avg_risky_weight": 0.5921204893725858,
+  "calmar": 0.4214843386929226,
+  "turnover_per_year": 2.153719198694099,
+  "psr_gt0": 0.9995297037953256,
+  "avg_risky_weight": 0.5920478126296465,
   "sharpe_ci95": [
-   0.329,
-   1.015
+   0.325,
+   0.997
   ]
  },
  "last_trades": [
