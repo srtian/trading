@@ -1,96 +1,82 @@
 {
- "asof": "2026-12-18",
- "status": "blocked",
- "blocked_by": [
-  "fx:SGD:history",
-  "fx:HKD:history",
-  "fx:CNY:history"
- ],
+ "asof": "2026-12-21",
+ "status": "pass",
+ "blocked_by": [],
  "checks": [
   {
    "key": "asset:nasdaq100",
    "symbol": "QQQ",
-   "status": "warn",
+   "status": "pass",
    "fail": [],
-   "warn": [
-    "1 个缺失收盘价"
-   ],
+   "warn": [],
    "info": {
     "first": "1999-03-10",
-    "last": "2026-12-18",
-    "rows": 6989,
+    "last": "2026-12-21",
+    "rows": 6990,
     "exchange": "XNYS",
     "sessions_behind": 0,
-    "tr_vs_vendor_max_annual_gap": 0.00010238695842479384
+    "tr_vs_vendor_max_annual_gap": 0.00010178436851504546
    },
    "required": true
   },
   {
    "key": "asset:csi300",
    "symbol": "510300.SS",
-   "status": "warn",
+   "status": "pass",
    "fail": [],
-   "warn": [
-    "1 个缺失收盘价"
-   ],
+   "warn": [],
    "info": {
     "first": "2012-05-04",
-    "last": "2026-12-18",
-    "rows": 3541,
+    "last": "2026-12-22",
+    "rows": 3542,
     "exchange": "XSHG",
     "sessions_behind": 0,
-    "tr_vs_vendor_max_annual_gap": 0.00039335535597784244
+    "tr_vs_vendor_max_annual_gap": 0.0003933522198638073
    },
    "required": true
   },
   {
    "key": "asset:hsi",
    "symbol": "2800.HK",
-   "status": "warn",
+   "status": "pass",
    "fail": [],
-   "warn": [
-    "1 个缺失收盘价"
-   ],
+   "warn": [],
    "info": {
     "first": "2008-01-02",
-    "last": "2026-12-18",
-    "rows": 4674,
+    "last": "2026-12-22",
+    "rows": 4675,
     "exchange": "XHKG",
     "sessions_behind": 0,
-    "tr_vs_vendor_max_annual_gap": 0.0011222089855734696
+    "tr_vs_vendor_max_annual_gap": 0.001121928815255413
    },
    "required": true
   },
   {
    "key": "asset:ust_long",
    "symbol": "TLT",
-   "status": "warn",
+   "status": "pass",
    "fail": [],
-   "warn": [
-    "1 个缺失收盘价"
-   ],
+   "warn": [],
    "info": {
     "first": "2002-07-30",
-    "last": "2026-12-18",
-    "rows": 6138,
+    "last": "2026-12-21",
+    "rows": 6139,
     "exchange": "XNYS",
     "sessions_behind": 0,
-    "tr_vs_vendor_max_annual_gap": 0.00042079557297824977
+    "tr_vs_vendor_max_annual_gap": 0.0004211145438390851
    },
    "required": true
   },
   {
    "key": "asset:gold",
    "symbol": "GLD",
-   "status": "warn",
+   "status": "pass",
    "fail": [],
-   "warn": [
-    "1 个缺失收盘价"
-   ],
+   "warn": [],
    "info": {
     "first": "2004-11-18",
-    "last": "2026-12-18",
-    "rows": 5556,
+    "last": "2026-12-21",
+    "rows": 5557,
     "exchange": "XNYS",
     "sessions_behind": 0,
     "tr_vs_vendor_max_annual_gap": 3.3306690738754696e-15
@@ -100,48 +86,48 @@
   {
    "key": "asset:ust_mid",
    "symbol": "IEF",
-   "status": "warn",
+   "status": "pass",
    "fail": [],
-   "warn": [
-    "1 个缺失收盘价"
-   ],
+   "warn": [],
    "info": {
     "first": "2002-07-30",
-    "last": "2026-12-18",
-    "rows": 6138,
+    "last": "2026-12-21",
+    "rows": 6139,
     "exchange": "XNYS",
     "sessions_behind": 0,
-    "tr_vs_vendor_max_annual_gap": 0.0001491160635336275
+    "tr_vs_vendor_max_annual_gap": 0.00014841384432218163
    },
    "required": false
   },
   {
    "key": "cash:usd_tbill",
    "symbol": "BIL",
-   "status": "warn",
+   "status": "pass",
    "fail": [],
-   "warn": [
-    "1 个缺失收盘价"
-   ],
+   "warn": [],
    "info": {
     "first": "2007-05-30",
-    "last": "2026-12-18",
-    "rows": 4922,
+    "last": "2026-12-21",
+    "rows": 4923,
     "exchange": "XNYS",
     "sessions_behind": 0,
-    "tr_vs_vendor_max_annual_gap": 1.4943642692166748e-05
+    "tr_vs_vendor_max_annual_gap": 1.5137587111579975e-05
    },
    "required": true
   },
   {
    "key": "fx:SGD:history",
    "symbol": "DEXSIUS",
-   "status": "fail",
-   "fail": [
-    "无数据"
-   ],
+   "status": "pass",
+   "fail": [],
    "warn": [],
-   "info": {},
+   "info": {
+    "first": "1999-01-04",
+    "last": "2026-12-18",
+    "rows": 7012,
+    "exchange": "XNYS",
+    "sessions_behind": 1
+   },
    "required": true
   },
   {
@@ -152,23 +138,29 @@
    "warn": [],
    "info": {
     "first": "2003-12-01",
-    "last": "2026-12-19",
-    "rows": 5998,
+    "last": "2026-12-22",
+    "rows": 6000,
     "exchange": "XNYS",
     "sessions_behind": 0,
-    "overlap_days": 0
+    "overlap_days": 250,
+    "median_abs_rel_diff": 0.0014155628741411852,
+    "max_abs_rel_diff": 0.006019800396039665
    },
    "required": true
   },
   {
    "key": "fx:HKD:history",
    "symbol": "DEXHKUS",
-   "status": "fail",
-   "fail": [
-    "无数据"
-   ],
+   "status": "pass",
+   "fail": [],
    "warn": [],
-   "info": {},
+   "info": {
+    "first": "1999-01-04",
+    "last": "2026-12-18",
+    "rows": 7012,
+    "exchange": "XNYS",
+    "sessions_behind": 1
+   },
    "required": true
   },
   {
@@ -179,23 +171,29 @@
    "warn": [],
    "info": {
     "first": "2001-07-16",
-    "last": "2026-12-19",
-    "rows": 6444,
+    "last": "2026-12-22",
+    "rows": 6446,
     "exchange": "XNYS",
     "sessions_behind": 0,
-    "overlap_days": 0
+    "overlap_days": 250,
+    "median_abs_rel_diff": 0.00017401671245859118,
+    "max_abs_rel_diff": 0.002017881055180526
    },
    "required": true
   },
   {
    "key": "fx:CNY:history",
    "symbol": "DEXCHUS",
-   "status": "fail",
-   "fail": [
-    "无数据"
-   ],
+   "status": "pass",
+   "fail": [],
    "warn": [],
-   "info": {},
+   "info": {
+    "first": "1999-01-04",
+    "last": "2026-12-18",
+    "rows": 7013,
+    "exchange": "XNYS",
+    "sessions_behind": 1
+   },
    "required": true
   },
   {
@@ -206,45 +204,59 @@
    "warn": [],
    "info": {
     "first": "2001-06-25",
-    "last": "2026-12-19",
-    "rows": 6388,
+    "last": "2026-12-22",
+    "rows": 6390,
     "exchange": "XNYS",
     "sessions_behind": 0,
-    "overlap_days": 0
+    "overlap_days": 250,
+    "median_abs_rel_diff": 0.0007210348485304774,
+    "max_abs_rel_diff": 0.01004895604315803
    },
    "required": true
   },
   {
    "key": "macro:fed_upper",
    "symbol": "DFEDTARU",
-   "status": "fail",
-   "fail": [
-    "无数据"
-   ],
+   "status": "pass",
+   "fail": [],
    "warn": [],
-   "info": {},
+   "info": {
+    "first": "2008-12-16",
+    "last": "2026-12-21",
+    "rows": 6580,
+    "exchange": "XNYS",
+    "sessions_behind": 0
+   },
    "required": false
   },
   {
    "key": "macro:ust10y",
    "symbol": "DGS10",
-   "status": "fail",
-   "fail": [
-    "无数据"
-   ],
+   "status": "pass",
+   "fail": [],
    "warn": [],
-   "info": {},
+   "info": {
+    "first": "1999-01-04",
+    "last": "2026-12-18",
+    "rows": 6995,
+    "exchange": "XNYS",
+    "sessions_behind": 1
+   },
    "required": false
   },
   {
    "key": "macro:real10y",
    "symbol": "DFII10",
-   "status": "fail",
-   "fail": [
-    "无数据"
-   ],
+   "status": "pass",
+   "fail": [],
    "warn": [],
-   "info": {},
+   "info": {
+    "first": "2003-01-02",
+    "last": "2026-12-18",
+    "rows": 5995,
+    "exchange": "XNYS",
+    "sessions_behind": 1
+   },
    "required": false
   },
   {
@@ -255,8 +267,8 @@
    "warn": [],
    "info": {
     "first": "1999-01-01",
-    "last": "2026-12-18",
-    "rows": 7070,
+    "last": "2026-12-21",
+    "rows": 7071,
     "exchange": "XNYS",
     "sessions_behind": 0
    },
