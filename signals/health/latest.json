@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-23",
- "status": "pass",
+ "asof": "2026-12-24",
+ "status": "warn",
  "blocked_by": [],
  "checks": [
   {
@@ -11,11 +11,11 @@
    "warn": [],
    "info": {
     "first": "1999-03-10",
-    "last": "2026-12-23",
-    "rows": 6992,
+    "last": "2026-12-24",
+    "rows": 6993,
     "exchange": "XNYS",
     "sessions_behind": 0,
-    "tr_vs_vendor_max_annual_gap": 0.00010239085318397567
+    "tr_vs_vendor_max_annual_gap": 0.00010208478506801288
    },
    "required": true
   },
@@ -27,27 +27,29 @@
    "warn": [],
    "info": {
     "first": "2012-05-04",
-    "last": "2026-12-24",
-    "rows": 3544,
+    "last": "2026-12-25",
+    "rows": 3545,
     "exchange": "XSHG",
     "sessions_behind": 0,
-    "tr_vs_vendor_max_annual_gap": 0.0003931940914423393
+    "tr_vs_vendor_max_annual_gap": 0.00039335781734539665
    },
    "required": true
   },
   {
    "key": "asset:hsi",
    "symbol": "2800.HK",
-   "status": "pass",
+   "status": "warn",
    "fail": [],
-   "warn": [],
+   "warn": [
+    "1 个缺失收盘价"
+   ],
    "info": {
     "first": "2008-01-02",
     "last": "2026-12-24",
     "rows": 4677,
     "exchange": "XHKG",
     "sessions_behind": 0,
-    "tr_vs_vendor_max_annual_gap": 0.0011221228484390444
+    "tr_vs_vendor_max_annual_gap": 0.0011221117143545012
    },
    "required": true
   },
@@ -59,11 +61,11 @@
    "warn": [],
    "info": {
     "first": "2002-07-30",
-    "last": "2026-12-23",
-    "rows": 6141,
+    "last": "2026-12-24",
+    "rows": 6142,
     "exchange": "XNYS",
     "sessions_behind": 0,
-    "tr_vs_vendor_max_annual_gap": 0.0004221225196632261
+    "tr_vs_vendor_max_annual_gap": 0.00042089341658368973
    },
    "required": true
   },
@@ -75,8 +77,8 @@
    "warn": [],
    "info": {
     "first": "2004-11-18",
-    "last": "2026-12-23",
-    "rows": 5559,
+    "last": "2026-12-24",
+    "rows": 5560,
     "exchange": "XNYS",
     "sessions_behind": 0,
     "tr_vs_vendor_max_annual_gap": 3.3306690738754696e-15
@@ -91,11 +93,11 @@
    "warn": [],
    "info": {
     "first": "2002-07-30",
-    "last": "2026-12-23",
-    "rows": 6141,
+    "last": "2026-12-24",
+    "rows": 6142,
     "exchange": "XNYS",
     "sessions_behind": 0,
-    "tr_vs_vendor_max_annual_gap": 0.00014910184530370074
+    "tr_vs_vendor_max_annual_gap": 0.00014851748752064964
    },
    "required": false
   },
@@ -107,11 +109,11 @@
    "warn": [],
    "info": {
     "first": "2007-05-30",
-    "last": "2026-12-23",
-    "rows": 4925,
+    "last": "2026-12-24",
+    "rows": 4926,
     "exchange": "XNYS",
     "sessions_behind": 0,
-    "tr_vs_vendor_max_annual_gap": 1.5104660344045229e-05
+    "tr_vs_vendor_max_annual_gap": 1.5294367851748092e-05
    },
    "required": true
   },
@@ -126,7 +128,7 @@
     "last": "2026-12-18",
     "rows": 7012,
     "exchange": "XNYS",
-    "sessions_behind": 3
+    "sessions_behind": 4
    },
    "required": true
   },
@@ -138,8 +140,8 @@
    "warn": [],
    "info": {
     "first": "2003-12-01",
-    "last": "2026-12-24",
-    "rows": 6002,
+    "last": "2026-12-25",
+    "rows": 6003,
     "exchange": "XNYS",
     "sessions_behind": 0,
     "overlap_days": 250,
@@ -159,7 +161,7 @@
     "last": "2026-12-18",
     "rows": 7012,
     "exchange": "XNYS",
-    "sessions_behind": 3
+    "sessions_behind": 4
    },
    "required": true
   },
@@ -171,8 +173,8 @@
    "warn": [],
    "info": {
     "first": "2001-07-16",
-    "last": "2026-12-24",
-    "rows": 6448,
+    "last": "2026-12-25",
+    "rows": 6449,
     "exchange": "XNYS",
     "sessions_behind": 0,
     "overlap_days": 250,
@@ -192,7 +194,7 @@
     "last": "2026-12-18",
     "rows": 7013,
     "exchange": "XNYS",
-    "sessions_behind": 3
+    "sessions_behind": 4
    },
    "required": true
   },
@@ -204,8 +206,8 @@
    "warn": [],
    "info": {
     "first": "2001-06-25",
-    "last": "2026-12-24",
-    "rows": 6392,
+    "last": "2026-12-25",
+    "rows": 6393,
     "exchange": "XNYS",
     "sessions_behind": 0,
     "overlap_days": 250,
@@ -222,8 +224,8 @@
    "warn": [],
    "info": {
     "first": "2008-12-16",
-    "last": "2026-12-23",
-    "rows": 6582,
+    "last": "2026-12-24",
+    "rows": 6583,
     "exchange": "XNYS",
     "sessions_behind": 0
    },
@@ -240,7 +242,7 @@
     "last": "2026-12-22",
     "rows": 6997,
     "exchange": "XNYS",
-    "sessions_behind": 1
+    "sessions_behind": 2
    },
    "required": false
   },
@@ -255,7 +257,7 @@
     "last": "2026-12-22",
     "rows": 5997,
     "exchange": "XNYS",
-    "sessions_behind": 1
+    "sessions_behind": 2
    },
    "required": false
   },
@@ -267,8 +269,8 @@
    "warn": [],
    "info": {
     "first": "1999-01-01",
-    "last": "2026-12-23",
-    "rows": 7073,
+    "last": "2026-12-24",
+    "rows": 7074,
     "exchange": "XNYS",
     "sessions_behind": 0
    },
