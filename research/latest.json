@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-19T08:53:42+00:00",
+ "generated_at": "2026-12-26T09:21:59+00:00",
  "config_sha256": "f599f6948264447f2f8645c9b1fb95ddbf5c01c75f48110ce18f2ea88a2d0e7c",
  "base_currency": "SGD",
  "period": [
-  "2003-12-16",
-  "2026-12-18"
+  "2000-03-14",
+  "2026-12-24"
  ],
  "labels": {
   "strategy": "主策略",
@@ -14,71 +14,71 @@
  },
  "metrics": {
   "strategy": {
-   "start": "2003-12-16",
-   "end": "2026-12-18",
-   "cagr": 0.064158,
-   "vol": 0.092011,
-   "sharpe": 0.788553,
-   "sortino": 1.006616,
-   "max_drawdown": -0.117033,
-   "calmar": 0.548203,
-   "turnover_per_year": 2.464516,
-   "psr_gt0": 0.999902,
-   "avg_risky_weight": 0.678655,
+   "start": "2000-03-14",
+   "end": "2026-12-24",
+   "cagr": 0.058968,
+   "vol": 0.084743,
+   "sharpe": 0.64733,
+   "sortino": 0.794183,
+   "max_drawdown": -0.140101,
+   "calmar": 0.420898,
+   "turnover_per_year": 2.152178,
+   "psr_gt0": 0.99953,
+   "avg_risky_weight": 0.591685,
    "sharpe_ci95": [
-    0.418375,
-    1.170274
+    0.314238,
+    0.989915
    ]
   },
   "no_trend": {
-   "start": "2003-12-16",
-   "end": "2026-12-18",
-   "cagr": 0.076572,
-   "vol": 0.091396,
-   "sharpe": 0.889455,
-   "sortino": 1.280739,
-   "max_drawdown": -0.242795,
-   "calmar": 0.315378,
-   "turnover_per_year": 0.44634,
-   "psr_gt0": 0.999988,
-   "avg_risky_weight": 0.953743,
+   "start": "2000-03-14",
+   "end": "2026-12-24",
+   "cagr": 0.060803,
+   "vol": 0.088173,
+   "sharpe": 0.598552,
+   "sortino": 0.87312,
+   "max_drawdown": -0.260149,
+   "calmar": 0.233724,
+   "turnover_per_year": 0.404146,
+   "psr_gt0": 0.998982,
+   "avg_risky_weight": 0.866021,
    "sharpe_ci95": [
-    0.444882,
-    1.320303
+    0.213384,
+    0.999922
    ]
   },
   "const_avg": {
-   "start": "2003-12-16",
-   "end": "2026-12-18",
-   "cagr": 0.057581,
-   "vol": 0.076902,
-   "sharpe": 0.839377,
-   "sortino": 1.161891,
-   "max_drawdown": -0.171793,
-   "calmar": 0.33518,
-   "turnover_per_year": 0.239729,
-   "psr_gt0": 0.999969,
-   "avg_risky_weight": 0.679081,
+   "start": "2000-03-14",
+   "end": "2026-12-24",
+   "cagr": 0.040248,
+   "vol": 0.069495,
+   "sharpe": 0.486194,
+   "sortino": 0.674366,
+   "max_drawdown": -0.227945,
+   "calmar": 0.176567,
+   "turnover_per_year": 0.263566,
+   "psr_gt0": 0.994014,
+   "avg_risky_weight": 0.591983,
    "sharpe_ci95": [
-    0.393575,
-    1.291841
+    0.107635,
+    0.889989
    ]
   },
   "buy_hold_first": {
-   "start": "2003-12-16",
-   "end": "2026-12-18",
-   "cagr": 0.131541,
-   "vol": 0.216452,
-   "sharpe": 0.673314,
-   "sortino": 0.880357,
-   "max_drawdown": -0.507172,
-   "calmar": 0.259362,
-   "turnover_per_year": 0.036007,
-   "psr_gt0": 0.999347,
+   "start": "2000-03-14",
+   "end": "2026-12-24",
+   "cagr": 0.066415,
+   "vol": 0.261949,
+   "sharpe": 0.336267,
+   "sortino": 0.439494,
+   "max_drawdown": -0.82269,
+   "calmar": 0.080729,
+   "turnover_per_year": 0.035985,
+   "psr_gt0": 0.959143,
    "avg_risky_weight": 1.0,
    "sharpe_ci95": [
-    0.309136,
-    1.074545
+    -0.001826,
+    0.692767
    ]
   }
  },
@@ -86,94 +86,94 @@
   {
    "id": "H1",
    "claim": "趋势层把最大回撤缩小至少三分之一（相对无趋势）",
-   "value": 0.482024,
+   "value": 0.538543,
    "result": "通过",
-   "detail": "主策略 -11.7%，无趋势 -24.3%"
+   "detail": "主策略 -14.0%，无趋势 -26.0%"
   },
   {
    "id": "H2",
    "claim": "趋势层不显著降低夏普（夏普差的 95% 置信区间包含 0）",
    "value": {
-    "diff": -0.100911,
+    "diff": 0.048782,
     "ci95": [
-     -0.397462,
-     0.199894
+     -0.232154,
+     0.339933
     ],
-    "p_le_0": 0.752,
-    "n": 5788
+    "p_le_0": 0.3785,
+    "n": 6736
    },
    "result": "通过",
-   "detail": "夏普差 -0.10，95% 区间 [-0.40, +0.20]"
+   "detail": "夏普差 +0.05，95% 区间 [-0.23, +0.34]"
   },
   {
    "id": "H3",
    "claim": "择时本身有价值（夏普高于恒定平均仓位，区间下沿 > 0）",
    "value": {
-    "diff": -0.050829,
+    "diff": 0.161149,
     "ci95": [
-     -0.387843,
-     0.282415
+     -0.151929,
+     0.488234
     ],
-    "p_le_0": 0.636,
-    "n": 5788
+    "p_le_0": 0.17,
+    "n": 6736
    },
-   "result": "不通过",
-   "detail": "夏普差 -0.05，95% 区间 [-0.39, +0.28]"
+   "result": "方向一致但不显著",
+   "detail": "夏普差 +0.16，95% 区间 [-0.15, +0.49]"
   }
  ],
  "segments": [
   {
-   "period": "2003-2010",
+   "period": "2000-2008",
    "strategy": {
-    "sharpe": 0.710628,
-    "max_drawdown": -0.101302,
-    "cagr": 0.021132
+    "sharpe": 0.234423,
+    "max_drawdown": -0.140101,
+    "cagr": 0.023702
    },
    "no_trend": {
-    "sharpe": 1.1836,
-    "max_drawdown": -0.101071,
-    "cagr": 0.065977
+    "sharpe": 0.09047,
+    "max_drawdown": -0.260149,
+    "cagr": 0.014711
    },
    "const_avg": {
-    "sharpe": 0.888509,
-    "max_drawdown": -0.126057,
-    "cagr": 0.026864
+    "sharpe": -0.181617,
+    "max_drawdown": -0.227945,
+    "cagr": -0.006377
    }
   },
   {
-   "period": "2011-2018",
+   "period": "2009-2017",
    "strategy": {
-    "sharpe": 0.959228,
-    "max_drawdown": -0.117033,
-    "cagr": 0.081392
+    "sharpe": 1.050221,
+    "max_drawdown": -0.127856,
+    "cagr": 0.071811
    },
    "no_trend": {
-    "sharpe": 0.985487,
-    "max_drawdown": -0.079128,
-    "cagr": 0.082618
+    "sharpe": 1.34001,
+    "max_drawdown": -0.083182,
+    "cagr": 0.09576
    },
    "const_avg": {
-    "sharpe": 0.946505,
-    "max_drawdown": -0.048838,
-    "cagr": 0.06166
+    "sharpe": 1.32588,
+    "max_drawdown": -0.046958,
+    "cagr": 0.058361
    }
   },
   {
-   "period": "2019-2026",
+   "period": "2018-2026",
    "strategy": {
-    "sharpe": 0.715014,
-    "max_drawdown": -0.098904,
-    "cagr": 0.086293
+    "sharpe": 0.612293,
+    "max_drawdown": -0.101001,
+    "cagr": 0.080285
    },
    "no_trend": {
-    "sharpe": 0.617804,
-    "max_drawdown": -0.242795,
-    "cagr": 0.080823
+    "sharpe": 0.495273,
+    "max_drawdown": -0.239386,
+    "cagr": 0.071379
    },
    "const_avg": {
-    "sharpe": 0.757309,
-    "max_drawdown": -0.171793,
-    "cagr": 0.08204
+    "sharpe": 0.6265,
+    "max_drawdown": -0.14879,
+    "cagr": 0.067545
    }
   }
  ],
@@ -182,27 +182,15 @@
   "rows": [
    {
     "params": {
-     "sizing.vol_target": 0.14,
-     "rebalance.buffer": 0.2,
-     "trend.attenuation": true
-    },
-    "label": "vol_target=0.14, buffer=0.2, attenuation=True",
-    "sharpe": 0.849517,
-    "cagr": 0.07106,
-    "max_drawdown": -0.117182,
-    "turnover_per_year": 1.890444
-   },
-   {
-    "params": {
      "sizing.vol_target": 0.12,
      "rebalance.buffer": 0.2,
      "trend.attenuation": true
     },
     "label": "vol_target=0.12, buffer=0.2, attenuation=True",
-    "sharpe": 0.84593,
-    "cagr": 0.068503,
-    "max_drawdown": -0.105903,
-    "turnover_per_year": 2.005123
+    "sharpe": 0.699983,
+    "cagr": 0.062976,
+    "max_drawdown": -0.132372,
+    "turnover_per_year": 1.743387
    },
    {
     "params": {
@@ -211,46 +199,22 @@
      "trend.attenuation": true
     },
     "label": "vol_target=0.1, buffer=0.2, attenuation=True",
-    "sharpe": 0.838594,
-    "cagr": 0.065582,
-    "max_drawdown": -0.115093,
-    "turnover_per_year": 2.122552
+    "sharpe": 0.694758,
+    "cagr": 0.059995,
+    "max_drawdown": -0.12205,
+    "turnover_per_year": 1.851555
    },
    {
     "params": {
      "sizing.vol_target": 0.14,
      "rebalance.buffer": 0.2,
-     "trend.attenuation": false
-    },
-    "label": "vol_target=0.14, buffer=0.2, attenuation=False",
-    "sharpe": 0.819386,
-    "cagr": 0.067897,
-    "max_drawdown": -0.118605,
-    "turnover_per_year": 1.61792
-   },
-   {
-    "params": {
-     "sizing.vol_target": 0.14,
-     "rebalance.buffer": 0.1,
      "trend.attenuation": true
     },
-    "label": "vol_target=0.14, buffer=0.1, attenuation=True",
-    "sharpe": 0.812716,
-    "cagr": 0.069838,
-    "max_drawdown": -0.107056,
-    "turnover_per_year": 2.706098
-   },
-   {
-    "params": {
-     "sizing.vol_target": 0.12,
-     "rebalance.buffer": 0.2,
-     "trend.attenuation": false
-    },
-    "label": "vol_target=0.12, buffer=0.2, attenuation=False",
-    "sharpe": 0.808393,
-    "cagr": 0.063939,
-    "max_drawdown": -0.110966,
-    "turnover_per_year": 1.706731
+    "label": "vol_target=0.14, buffer=0.2, attenuation=True",
+    "sharpe": 0.690597,
+    "cagr": 0.063983,
+    "max_drawdown": -0.147243,
+    "turnover_per_year": 1.620111
    },
    {
     "params": {
@@ -259,10 +223,22 @@
      "trend.attenuation": true
     },
     "label": "vol_target=0.12, buffer=0.1, attenuation=True",
-    "sharpe": 0.807576,
-    "cagr": 0.067142,
-    "max_drawdown": -0.113569,
-    "turnover_per_year": 2.773602
+    "sharpe": 0.667892,
+    "cagr": 0.061851,
+    "max_drawdown": -0.140101,
+    "turnover_per_year": 2.425079
+   },
+   {
+    "params": {
+     "sizing.vol_target": 0.14,
+     "rebalance.buffer": 0.1,
+     "trend.attenuation": true
+    },
+    "label": "vol_target=0.14, buffer=0.1, attenuation=True",
+    "sharpe": 0.666887,
+    "cagr": 0.063814,
+    "max_drawdown": -0.157821,
+    "turnover_per_year": 2.342822
    },
    {
     "params": {
@@ -271,22 +247,22 @@
      "trend.attenuation": true
     },
     "label": "vol_target=0.1, buffer=0.1, attenuation=True",
-    "sharpe": 0.798349,
-    "cagr": 0.063696,
-    "max_drawdown": -0.122513,
-    "turnover_per_year": 2.808855
+    "sharpe": 0.664979,
+    "cagr": 0.058898,
+    "max_drawdown": -0.130886,
+    "turnover_per_year": 2.480683
    },
    {
     "params": {
      "sizing.vol_target": 0.14,
-     "rebalance.buffer": 0.1,
+     "rebalance.buffer": 0.2,
      "trend.attenuation": false
     },
-    "label": "vol_target=0.14, buffer=0.1, attenuation=False",
-    "sharpe": 0.797722,
-    "cagr": 0.067894,
-    "max_drawdown": -0.118845,
-    "turnover_per_year": 2.433716
+    "label": "vol_target=0.14, buffer=0.2, attenuation=False",
+    "sharpe": 0.662895,
+    "cagr": 0.061316,
+    "max_drawdown": -0.147243,
+    "turnover_per_year": 1.418463
    },
    {
     "params": {
@@ -295,34 +271,34 @@
      "trend.attenuation": true
     },
     "label": "vol_target=0.12, buffer=0.05, attenuation=True",
-    "sharpe": 0.790421,
-    "cagr": 0.066751,
-    "max_drawdown": -0.11862,
-    "turnover_per_year": 3.247857
+    "sharpe": 0.655932,
+    "cagr": 0.061591,
+    "max_drawdown": -0.138891,
+    "turnover_per_year": 2.852255
    },
    {
     "params": {
      "sizing.vol_target": 0.12,
-     "rebalance.buffer": 0.1,
+     "rebalance.buffer": 0.2,
      "trend.attenuation": false
     },
-    "label": "vol_target=0.12, buffer=0.1, attenuation=False",
-    "sharpe": 0.788553,
-    "cagr": 0.064158,
-    "max_drawdown": -0.117033,
-    "turnover_per_year": 2.464516
+    "label": "vol_target=0.12, buffer=0.2, attenuation=False",
+    "sharpe": 0.653957,
+    "cagr": 0.058192,
+    "max_drawdown": -0.132372,
+    "turnover_per_year": 1.501047
    },
    {
     "params": {
      "sizing.vol_target": 0.14,
-     "rebalance.buffer": 0.05,
-     "trend.attenuation": true
+     "rebalance.buffer": 0.1,
+     "trend.attenuation": false
     },
-    "label": "vol_target=0.14, buffer=0.05, attenuation=True",
-    "sharpe": 0.788452,
-    "cagr": 0.06882,
-    "max_drawdown": -0.113601,
-    "turnover_per_year": 3.232566
+    "label": "vol_target=0.14, buffer=0.1, attenuation=False",
+    "sharpe": 0.652712,
+    "cagr": 0.061972,
+    "max_drawdown": -0.157821,
+    "turnover_per_year": 2.120294
    },
    {
     "params": {
@@ -331,10 +307,10 @@
      "trend.attenuation": true
     },
     "label": "vol_target=0.1, buffer=0.05, attenuation=True",
-    "sharpe": 0.782384,
-    "cagr": 0.063185,
-    "max_drawdown": -0.12605,
-    "turnover_per_year": 3.228825
+    "sharpe": 0.64987,
+    "cagr": 0.05833,
+    "max_drawdown": -0.133652,
+    "turnover_per_year": 2.862219
    },
    {
     "params": {
@@ -343,22 +319,34 @@
      "trend.attenuation": false
     },
     "label": "vol_target=0.1, buffer=0.2, attenuation=False",
-    "sharpe": 0.777442,
-    "cagr": 0.057843,
-    "max_drawdown": -0.112777,
-    "turnover_per_year": 1.811223
+    "sharpe": 0.649608,
+    "cagr": 0.05465,
+    "max_drawdown": -0.12278,
+    "turnover_per_year": 1.573665
+   },
+   {
+    "params": {
+     "sizing.vol_target": 0.12,
+     "rebalance.buffer": 0.1,
+     "trend.attenuation": false
+    },
+    "label": "vol_target=0.12, buffer=0.1, attenuation=False",
+    "sharpe": 0.64733,
+    "cagr": 0.058968,
+    "max_drawdown": -0.140101,
+    "turnover_per_year": 2.152178
    },
    {
     "params": {
      "sizing.vol_target": 0.14,
      "rebalance.buffer": 0.05,
-     "trend.attenuation": false
+     "trend.attenuation": true
     },
-    "label": "vol_target=0.14, buffer=0.05, attenuation=False",
-    "sharpe": 0.770823,
-    "cagr": 0.066565,
-    "max_drawdown": -0.119121,
-    "turnover_per_year": 2.977739
+    "label": "vol_target=0.14, buffer=0.05, attenuation=True",
+    "sharpe": 0.647175,
+    "cagr": 0.062988,
+    "max_drawdown": -0.158282,
+    "turnover_per_year": 2.81527
    },
    {
     "params": {
@@ -367,10 +355,22 @@
      "trend.attenuation": false
     },
     "label": "vol_target=0.1, buffer=0.1, attenuation=False",
-    "sharpe": 0.765961,
-    "cagr": 0.05835,
-    "max_drawdown": -0.114271,
-    "turnover_per_year": 2.486427
+    "sharpe": 0.637898,
+    "cagr": 0.05476,
+    "max_drawdown": -0.121881,
+    "turnover_per_year": 2.162654
+   },
+   {
+    "params": {
+     "sizing.vol_target": 0.14,
+     "rebalance.buffer": 0.05,
+     "trend.attenuation": false
+    },
+    "label": "vol_target=0.14, buffer=0.05, attenuation=False",
+    "sharpe": 0.637476,
+    "cagr": 0.061436,
+    "max_drawdown": -0.158282,
+    "turnover_per_year": 2.597629
    },
    {
     "params": {
@@ -379,10 +379,10 @@
      "trend.attenuation": false
     },
     "label": "vol_target=0.12, buffer=0.05, attenuation=False",
-    "sharpe": 0.763448,
-    "cagr": 0.062977,
-    "max_drawdown": -0.118859,
-    "turnover_per_year": 2.966567
+    "sharpe": 0.631699,
+    "cagr": 0.058276,
+    "max_drawdown": -0.138891,
+    "turnover_per_year": 2.593122
    },
    {
     "params": {
@@ -391,18 +391,18 @@
      "trend.attenuation": false
     },
     "label": "vol_target=0.1, buffer=0.05, attenuation=False",
-    "sharpe": 0.743647,
-    "cagr": 0.057234,
-    "max_drawdown": -0.113336,
-    "turnover_per_year": 2.912516
+    "sharpe": 0.624229,
+    "cagr": 0.054178,
+    "max_drawdown": -0.121447,
+    "turnover_per_year": 2.539667
    }
   ],
-  "best": "vol_target=0.14, buffer=0.2, attenuation=True",
-  "sharpe_max": 0.849517,
-  "sharpe_median": 0.794072,
-  "sharpe_min": 0.743647,
-  "pbo": 0.116939,
-  "dsr": 0.999916
+  "best": "vol_target=0.12, buffer=0.2, attenuation=True",
+  "sharpe_max": 0.699983,
+  "sharpe_median": 0.653334,
+  "sharpe_min": 0.624229,
+  "pbo": 0.299378,
+  "dsr": 0.999646
  },
  "candidates": [
   {
@@ -413,20 +413,20 @@
    "markets": [
     {
      "market": "SPY",
-     "sharpe_base": 0.506241,
-     "sharpe_candidate": 0.505665,
+     "sharpe_base": 0.466633,
+     "sharpe_candidate": 0.464977,
      "improves": false
     },
     {
      "market": "EFA",
-     "sharpe_base": 0.423792,
-     "sharpe_candidate": 0.422452,
+     "sharpe_base": 0.384611,
+     "sharpe_candidate": 0.381181,
      "improves": false
     },
     {
      "market": "EWJ",
-     "sharpe_base": 0.221815,
-     "sharpe_candidate": 0.195865,
+     "sharpe_base": 0.189711,
+     "sharpe_candidate": 0.163369,
      "improves": false
     }
    ],
@@ -440,20 +440,20 @@
    "markets": [
     {
      "market": "SPY",
-     "sharpe_base": 0.506241,
-     "sharpe_candidate": 0.469567,
+     "sharpe_base": 0.466633,
+     "sharpe_candidate": 0.430354,
      "improves": false
     },
     {
      "market": "EFA",
-     "sharpe_base": 0.423792,
-     "sharpe_candidate": 0.426932,
+     "sharpe_base": 0.384611,
+     "sharpe_candidate": 0.388323,
      "improves": true
     },
     {
      "market": "EWJ",
-     "sharpe_base": 0.221815,
-     "sharpe_candidate": 0.213632,
+     "sharpe_base": 0.189711,
+     "sharpe_candidate": 0.179096,
      "improves": false
     }
    ],
@@ -464,15 +464,15 @@
   "rule": "200 日均线 + 5 日确认 + 均线下行转国库券",
   "fee": 0.0065,
   "start": "2015-06-12",
-  "simulated_cagr": 0.136034,
+  "simulated_cagr": 0.136158,
   "simulated_exposure_now": 0.5,
   "period": [
    "2015-06-15",
-   "2026-12-18"
+   "2026-12-24"
   ],
-  "actual_cagr": 0.11062,
-  "gap": 0.025414,
-  "daily_corr": 0.92579,
+  "actual_cagr": 0.110771,
+  "gap": 0.025387,
+  "daily_corr": 0.925805,
   "status": "fail",
   "threshold": 0.005,
   "series": {
@@ -1056,7 +1056,8 @@
     "2026-11-25",
     "2026-12-03",
     "2026-12-10",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-24"
    ],
    "simulated": [
     0.99501,
@@ -1638,7 +1639,8 @@
     4.19069,
     4.31689,
     4.19013,
-    4.30611
+    4.30611,
+    4.35519
    ],
    "actual": [
     0.99798,
@@ -2220,7 +2222,8 @@
     3.22815,
     3.3292,
     3.22858,
-    3.32084
+    3.32084,
+    3.35649
    ]
   }
  },
@@ -2235,7 +2238,7 @@
     "Cederburg et al. (2020) On the Performance of Volatility-Managed Portfolios（反方）",
     "Harvey et al. (2018) The Impact of Volatility Targeting"
    ],
-   "evidence": "无趋势版本：夏普 0.89，波动 9.1%（目标 12%）。",
+   "evidence": "无趋势版本：夏普 0.60，波动 8.8%（目标 12%）。",
    "caveat": "目标波动只决定平均仓位，不能保证收益。"
   },
   {
@@ -2247,7 +2250,7 @@
     "Moskowitz, Ooi, Pedersen (2012) Time Series Momentum",
     "Hurst, Ooi, Pedersen (2017) A Century of Evidence on Trend-Following Investing"
    ],
-   "evidence": "最大回撤 -11.7% vs 无趋势 -24.3%；夏普 0.79 vs 0.89。H1 通过 H2 通过 H3 不通过",
+   "evidence": "最大回撤 -14.0% vs 无趋势 -26.0%；夏普 0.65 vs 0.60。H1 通过 H2 通过 H3 方向一致但不显著",
    "caveat": "快速 V 型反弹中会错过一部分涨幅。"
   },
   {
@@ -2258,7 +2261,7 @@
    "literature": [
     "Carver, Systematic Trading (2015)"
    ],
-   "evidence": "主策略年换手 246%。",
+   "evidence": "主策略年换手 215%。",
    "caveat": "缓冲越宽，实际仓位偏离目标越多。"
   },
   {
@@ -2270,7 +2273,7 @@
     "Bailey et al. (2017) The Probability of Backtest Overfitting",
     "Bailey & López de Prado (2014) The Deflated Sharpe Ratio"
    ],
-   "evidence": "18 组参数夏普 0.74～0.85（中位 0.79）；PBO 12%，DSR 100%。",
+   "evidence": "18 组参数夏普 0.62～0.70（中位 0.65）；PBO 30%，DSR 100%。",
    "caveat": "PBO 高而夏普平稳时，说明“挑最优”无意义，应保留默认参数。"
   },
   {
@@ -2279,7 +2282,7 @@
    "status": "未在所有样本外市场同向，不采纳",
    "hypothesis": "在主样本中观察到改善，需要在未使用过的市场上同向才采纳。",
    "literature": [],
-   "evidence": "SPY 0.51→0.51；EFA 0.42→0.42；EWJ 0.22→0.20",
+   "evidence": "SPY 0.47→0.46；EFA 0.38→0.38；EWJ 0.19→0.16",
    "caveat": "按预注册规则，改动必须登记在变更记录里。"
   },
   {
@@ -2288,7 +2291,7 @@
    "status": "未在所有样本外市场同向，不采纳",
    "hypothesis": "在主样本中观察到改善，需要在未使用过的市场上同向才采纳。",
    "literature": [],
-   "evidence": "SPY 0.51→0.47；EFA 0.42→0.43；EWJ 0.22→0.21",
+   "evidence": "SPY 0.47→0.43；EFA 0.38→0.39；EWJ 0.19→0.18",
    "caveat": "按预注册规则，改动必须登记在变更记录里。"
   },
   {
@@ -2299,7 +2302,7 @@
    "literature": [
     "Pacer NASDAQ-100 Trendpilot Index 方法说明"
    ],
-   "evidence": "2015-06-15 起：模拟年化 13.60%，实盘 11.06%，差 +2.54%（门槛 ±0.5%）；日收益相关 0.926。",
+   "evidence": "2015-06-15 起：模拟年化 13.62%，实盘 11.08%，差 +2.54%（门槛 ±0.5%）；日收益相关 0.926。",
    "caveat": "规则为依据公开说明的简化实现，与指数公司的细节可能有出入。"
   },
   {
