@@ -3,11 +3,11 @@
  "base_currency": "SGD",
  "status": "warn",
  "provenance": {
-  "generated_at": "2026-12-25T02:32:22+00:00",
+  "generated_at": "2026-12-26T02:19:08+00:00",
   "code_version": "0.1.0",
-  "git_sha": "7d4ac3e1893489831909906d24227b2f2b17ca35",
+  "git_sha": "f9492eb9bc16e29df8190d1dcf73c2483cf2970c",
   "config_sha256": "f599f6948264447f2f8645c9b1fb95ddbf5c01c75f48110ce18f2ea88a2d0e7c",
-  "data_manifest_sha256": "72b584f4c8621be94227c34176af40c7c76b740c4c62644bd0d7ad220ca4d55f",
+  "data_manifest_sha256": "c8876fd64f7a453c6637e2236ee255ea4971cce5a9706d3378c9905c67ea2665",
   "data_revisions_found": 7,
   "python": "3.12.16",
   "pandas": "3.1.2"
@@ -1030,10 +1030,10 @@
     "unit": "",
     "role": "tightening",
     "status": "ok",
-    "last": 106.064,
+    "last": 106.06,
     "last_date": "2026-12-24",
     "chg_1m": 0.0217,
-    "chg_3m": 0.0505,
+    "chg_3m": 0.0504,
     "pct_rank_10y": 0.919,
     "sma200": 100.8451,
     "state": "上行",
@@ -1354,7 +1354,7 @@
       104.9,
       105.51,
       106.29,
-      106.064
+      106.06
      ]
     }
    }
@@ -1398,8 +1398,8 @@
    "target": 0.0,
    "buffer_low": 0.0,
    "buffer_high": 0.0183,
-   "model_current": 0.015519,
-   "model_after_trade": 0.015519,
+   "model_current": 0.015518,
+   "model_after_trade": 0.015518,
    "outside_buffer": false,
    "withholding_rate": 0.15,
    "withholding_drag_annual": 0.001036
@@ -1414,23 +1414,23 @@
    ],
    "currency": "CNY",
    "risk_budget_input": 0.125,
-   "sigma_annual": 0.167941,
+   "sigma_annual": 0.168114,
    "forecast": 0.0,
    "attribution": {
     "risk_budget": 0.125,
-    "vol_scaled": 0.166328,
+    "vol_scaled": 0.166157,
     "after_trend": 0.0,
     "after_asset_cap": 0.0,
     "final": 0.0
    },
    "target": 0.0,
    "buffer_low": 0.0,
-   "buffer_high": 0.016633,
-   "model_current": 0.01195,
-   "model_after_trade": 0.01195,
+   "buffer_high": 0.016616,
+   "model_current": 0.011971,
+   "model_after_trade": 0.011971,
    "outside_buffer": false,
    "withholding_rate": 0.1,
-   "withholding_drag_annual": 0.001565
+   "withholding_drag_annual": null
   },
   {
    "id": "hsi",
@@ -1441,23 +1441,23 @@
    ],
    "currency": "HKD",
    "risk_budget_input": 0.125,
-   "sigma_annual": 0.179479,
+   "sigma_annual": 0.179833,
    "forecast": 0.0,
    "attribution": {
     "risk_budget": 0.125,
-    "vol_scaled": 0.155636,
+    "vol_scaled": 0.155329,
     "after_trend": 0.0,
     "after_asset_cap": 0.0,
     "final": 0.0
    },
    "target": 0.0,
    "buffer_low": 0.0,
-   "buffer_high": 0.015564,
-   "model_current": 0.012521,
-   "model_after_trade": 0.012521,
+   "buffer_high": 0.015533,
+   "model_current": 0.012564,
+   "model_after_trade": 0.012564,
    "outside_buffer": false,
    "withholding_rate": 0.0,
-   "withholding_drag_annual": null
+   "withholding_drag_annual": 0.0
   },
   {
    "id": "ust_long",
@@ -1480,8 +1480,8 @@
    "target": 0.0,
    "buffer_low": 0.0,
    "buffer_high": 0.047301,
-   "model_current": 0.041604,
-   "model_after_trade": 0.041604,
+   "model_current": 0.041601,
+   "model_after_trade": 0.041601,
    "outside_buffer": false,
    "withholding_rate": 0.0,
    "withholding_drag_annual": 0.0
@@ -1508,8 +1508,8 @@
    "target": 0.0,
    "buffer_low": 0.0,
    "buffer_high": 0.024542,
-   "model_current": 0.021563,
-   "model_after_trade": 0.021563,
+   "model_current": 0.021562,
+   "model_after_trade": 0.021562,
    "outside_buffer": false,
    "withholding_rate": 0.0,
    "withholding_drag_annual": 0.0
@@ -1545,15 +1545,15 @@
  "model_portfolio_backtest": {
   "start": "2000-03-14",
   "end": "2026-12-24",
-  "cagr": 0.05896587794234476,
-  "vol": 0.08474271426397846,
-  "sharpe": 0.6472998220864332,
-  "sortino": 0.7941879338742361,
+  "cagr": 0.05896844387063571,
+  "vol": 0.08474273324136368,
+  "sharpe": 0.6473304768656029,
+  "sortino": 0.7941834891866879,
   "max_drawdown": -0.1401013414151585,
-  "calmar": 0.4208801810655957,
+  "calmar": 0.42089849586733163,
   "turnover_per_year": 2.1521778394884086,
-  "psr_gt0": 0.9995296179867011,
-  "avg_risky_weight": 0.5916849958185715,
+  "psr_gt0": 0.9995298768609377,
+  "avg_risky_weight": 0.5916850044561265,
   "sharpe_ci95": [
    0.314,
    0.991
